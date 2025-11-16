@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="player.css">
+    <title>Player</title>
+</head>
+
+<body>
+    <header>
+        <div class="left-section">
+            <div class="menu-icon">
+                <img src="./utilities/sidebar.svg" alt="sidebar">
+            </div>
+
+            <div class="logo">
+                <a href="index.html">
+                <img src="./utilities/youtube-svg.svg" alt="logo">
+                Youtube</a>
+            </div>
+        </div>
+
+        <div class="search-section">
+            <input type="search" id="search" placeholder="Search">
+            <button class="search-btn">
+                <img src="./utilities/search-lens.svg" alt="search">
+            </button>
+        </div>
+
+        <div class="user">
+            <img src="./utilities/user-svg.svg" alt="user">
+        </div>
+    </header>
+
+    <aside id="sidebar">
+        <div class="home-section">
+            <div class="home">
+                <img src="./utilities/home.svg" alt="Home">
+                <span>Home</span>
+            </div>
+            <div class="shorts">
+                <img src="./utilities/shorts.svg" alt="shorts">
+                <span>Shorts</span>
+            </div>
+            <div class="subscription">
+                <img src="./utilities/subscription.svg" alt="Subscription">
+                <span>Subscription</span>
+            </div>
+        </div>
+    </aside>
+
+    <main class="player-page">
+        <section class="video-section">
+            <div class="video-wrapper"></div>
+
+            <div class="container">
+  <div class="video-details"></div>
+</div>
+        </section>
+
+
+        <div class="related-videos">
+        </div>
+    </main>
+
+
+    <script src="player.js"></script>
+</body>
+
+</html>

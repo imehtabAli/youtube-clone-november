@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* NAVBAR */
+header {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    border-bottom: 1px solid #dcdcdc;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background: white;
+}
+
+/* LEFT SECTION — sidebar + logo */
+.left-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu-icon img {
+    width: 24px;
+    cursor: pointer;
+}
+
+.logo {
+    cursor: pointer;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo img {
+    width: 28px;
+}
+
+/* SEARCH SECTION */
+.search-section {
+    display: flex;
+    align-items: center;
+    height: 40px;
+}
+
+#search {
+    width: 350px;
+    height: 100%;
+    padding: 0 14px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-btn {
+    height: 100%;
+    width: 60px;
+    border: 1px solid #ccc;
+    border-left: none;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.search-btn img {
+    width: 20px;
+}
+
+/* USER SECTION */
+.user img {
+    width: 34px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+
+aside {
+    position: fixed;
+    top: 56px;
+    /* below navbar */
+    left: 0;
+    width: 190px;
+    height: 100%;
+    background: #fff;
+    border-right: 1px solid #dcdcdc;
+    padding-top: 10px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    z-index: 999;
+}
+
+aside.active {
+    transform: translateX(0);
+}
+
+.home,
+.shorts,
+.subscription {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+.home img,
+.shorts img,
+.subscription img {
+    width: 24px;
+}
+
+/* MAIN GRID */
+.video-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* THUMBNAIL WRAPPER */
+.thumbnail-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ddd;
+}
+
+.thumbnail-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Duration badge */
+.thumbnail-wrapper .duration {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(0,0,0,0.85);
+    font-size: 12px;
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* BOTTOM TEXT */
+.bottom {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-left: 5px;
+}
+
+.title {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #000;
+    margin-bottom: 6px;
+}
+
+.channel {
+    font-size: 13px;
+    color: #555;
+}
+
+.meta {
+    font-size: 12px;
+    color: #777;
+    padding-bottom: 5px;
+}
+
+/* Base card style */
+.card {
+    transition: box-shadow 0.14s ease, transform 0.14s ease;
+}
+
+/* Subtle shadow + 1px lift */
+.card:hover {
+    box-shadow: 0px 4px 14px rgba(0,0,0,0.12);
+    transform: translateY(-0px);
+}
+
+/* Slight thumbnail zoom */
+.thumbnail-wrapper img {
+    transition: transform 0.22s ease;
+}
+
+.card:hover .thumbnail-wrapper img {
+    transform: scale(1.01);
+}
+
+/* .loader{
+    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 2rem;
+} */
+
+
+/* ================= LOADER ================= */
+.loader {
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 16px;
+    color: #555;
+    /* display: none; */
+}
+
+/* Animated spinner style (optional, more visual) */
+.loader::after {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin-left: 10px;
+    border: 3px solid red;
+    border-top: 3px solid #000;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+/* Spinner keyframes */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
